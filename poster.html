@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World Today — Monday 7 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f1e7;
+    color: #1a1a1a;
+  }
+  .page { width: 1024px; height: 1024px; padding: 0 34px 22px; display: flex; flex-direction: column; }
+
+  /* ---------- masthead ---------- */
+  .masthead {
+    background: #101d33; color: #f6f1e7;
+    margin: 0 -34px; padding: 18px 34px 14px;
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 6px solid #b3261e;
+  }
+  .masthead h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 56px; line-height: 0.95; letter-spacing: 1px; font-weight: 700;
+  }
+  .masthead h1 span { color: #e8b64c; }
+  .mast-date { text-align: right; }
+  .mast-date .day {
+    font-family: Georgia, serif; font-size: 30px; font-weight: 700; color: #e8b64c;
+    letter-spacing: 1px; line-height: 1.05;
+  }
+  .mast-date .sub { font-size: 15px; letter-spacing: 3px; color: #cfd6e2; margin-top: 6px; }
+
+  /* ---------- lead story ---------- */
+  .lead {
+    display: flex; gap: 26px; padding: 12px 0 10px;
+    border-bottom: 2px solid #101d33;
+  }
+  .lead-text { flex: 1 1 520px; }
+  .kicker {
+    display: inline-block; background: #b3261e; color: #fff;
+    font-size: 15px; font-weight: 700; letter-spacing: 2.5px; padding: 5px 10px;
+  }
+  .lead-text h2 {
+    font-family: Georgia, serif; font-size: 40px; line-height: 1.08;
+    margin: 12px 0 10px; font-weight: 700;
+  }
+  .lead-text p { font-size: 19px; line-height: 1.45; color: #333; }
+  .lead-text .src { font-size: 13px; color: #777; margin-top: 10px; letter-spacing: 1px; }
+  .lead-art { flex: 0 0 380px; height: 224px; border: 2px solid #101d33; background: #101d33; }
+
+  /* ---------- 2x2 grid ---------- */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 4px 0 0; }
+  .cell { display: flex; gap: 16px; padding: 10px 18px 9px 0; border-bottom: 1px solid #b9b2a2; }
+  .cell:nth-child(odd) { border-right: 1px solid #b9b2a2; padding-right: 18px; }
+  .cell:nth-child(even) { padding-left: 18px; }
+  .cell .icon { flex: 0 0 108px; height: 108px; border: 2px solid #101d33; }
+  .cell h3 { font-family: Georgia, serif; font-size: 25px; line-height: 1.15; margin: 2px 0 7px; }
+  .cell p { font-size: 16.5px; line-height: 1.4; color: #333; }
+  .tag { font-size: 12.5px; font-weight: 700; letter-spacing: 2px; color: #b3261e; }
+
+  /* ---------- also today ---------- */
+  .also { padding: 9px 0 0; }
+  .also h4 {
+    font-size: 14px; letter-spacing: 3px; color: #101d33;
+    border-bottom: 2px solid #101d33; padding-bottom: 5px; margin-bottom: 9px;
+  }
+  .also-row { display: flex; gap: 22px; }
+  .also-item { flex: 1; }
+  .also-item .a-tag { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: #b3261e; }
+  .also-item h5 { font-family: Georgia, serif; font-size: 19px; line-height: 1.2; margin: 4px 0 5px; }
+  .also-item p { font-size: 14.5px; line-height: 1.38; color: #444; }
+
+  /* ---------- footer ---------- */
+  .footer {
+    margin-top: auto; padding-top: 9px; border-top: 2px solid #101d33;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 13px; color: #666; letter-spacing: 0.5px;
+  }
+  .footer b { color: #101d33; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <h1>THE WORLD<br><span>TODAY</span></h1>
+    <div class="mast-date">
+      <div class="day">MONDAY<br>7 DECEMBER 2026</div>
+      <div class="sub">ONE DAY &middot; ONE PICTURE</div>
+    </div>
+  </header>
+
+  <!-- LEAD -->
+  <section class="lead">
+    <div class="lead-text">
+      <span class="kicker">LEAD &mdash; GAZA</span>
+      <h2>Israel says it killed Hamas military chief in Gaza strike</h2>
+      <p>An overnight strike in Gaza City kills Nafez Sabih, head of the
+      group&rsquo;s military wing, Israel says. The strike is the biggest
+      blow to the group&rsquo;s leadership in months, as ceasefire talks stall.</p>
+      <p class="src">BBC &middot; REUTERS &middot; 7 DECEMBER 2026</p>
+    </div>
+    <svg class="lead-art" viewBox="0 0 380 252" role="img" aria-label="Gaza City skyline at night">
+      <rect width="380" height="252" fill="#101d33"/>
+      <!-- stars -->
+      <g fill="#cfd6e2">
+        <circle cx="30" cy="30" r="2"/><circle cx="90" cy="18" r="2"/>
+        <circle cx="250" cy="24" r="2"/><circle cx="340" cy="20" r="2"/>
+        <circle cx="60" cy="52" r="1.5"/><circle cx="300" cy="58" r="1.5"/>
+      </g>
+      <!-- skyline -->
+      <g fill="#0a1424">
+        <rect x="0" y="120" width="46" height="132"/>
+        <rect x="52" y="92" width="40" height="160"/>
+        <rect x="98" y="140" width="52" height="112"/>
+        <rect x="156" y="78" width="44" height="174"/>
+        <rect x="206" y="118" width="50" height="134"/>
+        <rect x="262" y="96" width="42" height="156"/>
+        <rect x="310" y="132" width="70" height="120"/>
+      </g>
+      <!-- lit windows -->
+      <g fill="#e8b64c">
+        <rect x="12" y="132" width="8" height="10"/><rect x="28" y="152" width="8" height="10"/>
+        <rect x="62" y="104" width="8" height="10"/><rect x="76" y="130" width="8" height="10"/>
+        <rect x="110" y="152" width="8" height="10"/><rect x="130" y="168" width="8" height="10"/>
+        <rect x="168" y="92" width="8" height="10"/><rect x="182" y="120" width="8" height="10"/>
+        <rect x="218" y="130" width="8" height="10"/><rect x="238" y="150" width="8" height="10"/>
+        <rect x="272" y="110" width="8" height="10"/><rect x="288" y="136" width="8" height="10"/>
+        <rect x="322" y="146" width="8" height="10"/><rect x="348" y="164" width="8" height="10"/>
+      </g>
+      <!-- blast burst over the skyline -->
+      <g>
+        <path d="M178 52 L186 78 L196 64 L192 84 L210 76 L196 92 L214 100 L194 102 L200 120 L182 108 L178 128 L172 108 L154 120 L160 102 L140 100 L158 92 L144 76 L162 84 L158 64 L168 78 Z" fill="#f2b25c"/>
+        <circle cx="178" cy="90" r="18" fill="#fbe3a1"/>
+        <circle cx="178" cy="90" r="8" fill="#fff7d6"/>
+      </g>
+      <!-- minaret -->
+      <g fill="#0a1424">
+        <rect x="330" y="60" width="10" height="192"/>
+        <path d="M326 60 L335 40 L344 60 Z"/>
+      </g>
+      <rect x="0" y="228" width="380" height="24" fill="#060d18"/>
+    </svg>
+  </section>
+
+  <!-- 2 x 2 GRID -->
+  <section class="grid">
+    <div class="cell">
+      <svg class="icon" viewBox="0 0 108 108" role="img" aria-label="Ballot box">
+        <rect width="108" height="108" fill="#b3261e"/>
+        <rect x="28" y="40" width="52" height="48" rx="3" fill="#f6f1e7"/>
+        <rect x="28" y="40" width="52" height="10" fill="#101d33"/>
+        <rect x="46" y="26" width="16" height="16" fill="#f6f1e7" transform="rotate(45 54 34)"/>
+        <path d="M40 66 L50 76 L70 54" stroke="#b3261e" stroke-width="6" fill="none"/>
+        <rect x="18" y="88" width="72" height="6" fill="#101d33"/>
+      </svg>
+      <div>
+        <div class="tag">CANADA &middot; 7 DEC 2026</div>
+        <h3>Six ridings vote in federal by-elections</h3>
+        <p>Voters in Quebec, Ontario and Saskatchewan fill six Commons
+        seats. The Liberals hold 173 of 343 &mdash; a majority either way.</p>
+      </div>
+    </div>
+
+    <div class="cell">
+      <svg class="icon" viewBox="0 0 108 108" role="img" aria-label="Marbles in a drum">
+        <rect width="108" height="108" fill="#e8b64c"/>
+        <rect x="30" y="34" width="48" height="52" rx="4" fill="#8a5a2e"/>
+        <rect x="30" y="34" width="48" height="10" fill="#6e4423"/>
+        <circle cx="44" cy="60" r="8" fill="#b3261e"/>
+        <circle cx="62" cy="60" r="8" fill="#101d33"/>
+        <circle cx="53" cy="76" r="8" fill="#f6f1e7"/>
+        <circle cx="84" cy="22" r="7" fill="#2e6f8e"/>
+        <circle cx="22" cy="26" r="6" fill="#b3261e"/>
+      </svg>
+      <div>
+        <div class="tag">THE GAMBIA &middot; 7 DEC 2026</div>
+        <h3>Barrow leads the marble count</h3>
+        <p>Provisional results from 34 of 53 constituencies put President
+        Barrow on 49.8%, Darboe 27.9%. The final tally is due today.</p>
+      </div>
+    </div>
+
+    <div class="cell">
+      <svg class="icon" viewBox="0 0 108 108" role="img" aria-label="Parliament building">
+        <rect width="108" height="108" fill="#101d33"/>
+        <g fill="#e8b64c">
+          <rect x="24" y="30" width="60" height="8"/>
+          <rect x="30" y="42" width="6" height="34"/>
+          <rect x="51" y="42" width="6" height="34"/>
+          <rect x="72" y="42" width="6" height="34"/>
+          <rect x="20" y="76" width="68" height="6"/>
+          <rect x="14" y="84" width="80" height="6"/>
+        </g>
+        <path d="M24 30 L54 12 L84 30 Z" fill="#b3261e"/>
+      </svg>
+      <div>
+        <div class="tag">NORTHERN CYPRUS &middot; 7 DEC 2026</div>
+        <h3>CTP ahead as the count runs on</h3>
+        <p>Turkish Cypriots voted on Sunday for a new 50-seat assembly.
+        Polls put the centre-left Republican Turkish Party first.</p>
+      </div>
+    </div>
+
+    <div class="cell">
+      <svg class="icon" viewBox="0 0 108 108" role="img" aria-label="Exam paper">
+        <rect width="108" height="108" fill="#2e6f8e"/>
+        <rect x="30" y="18" width="48" height="72" rx="3" fill="#f6f1e7"/>
+        <rect x="38" y="30" width="32" height="5" fill="#101d33"/>
+        <rect x="38" y="42" width="32" height="4" fill="#888"/>
+        <rect x="38" y="51" width="32" height="4" fill="#888"/>
+        <rect x="38" y="60" width="24" height="4" fill="#888"/>
+        <circle cx="66" cy="76" r="9" fill="none" stroke="#b3261e" stroke-width="4"/>
+        <path d="M60 76 L65 81 L73 71" stroke="#b3261e" stroke-width="4" fill="none"/>
+      </svg>
+      <div>
+        <div class="tag">MALAYSIA &middot; 7 DEC 2026</div>
+        <h3>Three teachers charged over exam leak</h3>
+        <p>Three teachers face court in Ipoh today over the SPM paper leak.
+        Re-sits for the affected papers are set for 11&ndash;18 January.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALSO TODAY -->
+  <section class="also">
+    <h4>ALSO TODAY</h4>
+    <div class="also-row">
+      <div class="also-item">
+        <div class="a-tag">AUSTRALIA &middot; 7 DEC</div>
+        <h5>Surfer killed in shark attack</h5>
+        <p>A surfer dies in a suspected shark attack in south-eastern
+        Australia; crowds gather at Bondi to remember shooting victims.</p>
+      </div>
+      <div class="also-item">
+        <div class="a-tag">MARKETS &middot; 7 DEC</div>
+        <h5>The week ahead: RBA, then the Fed</h5>
+        <p>The RBA decides on Tuesday, the Fed on Wednesday. The ASX sits
+        at 9,066 after a fifth straight gain; the Dow is up seven in a row.</p>
+      </div>
+      <div class="also-item">
+        <div class="a-tag">PAKISTAN &middot; BACKGROUND</div>
+        <h5>Car bomb behind mine attack</h5>
+        <p>A huge car bomb was used in the Reko Diq mine attack, a minister
+        says. Eight people were killed on Friday night, 5 December.</p>
+      </div>
+      <div class="also-item">
+        <div class="a-tag">SPACE &middot; BACKGROUND 6 DEC</div>
+        <h5>China&rsquo;s &ldquo;brazen&rdquo; weapon test</h5>
+        <p>China tested a space-based weapon able to hit missiles, a US
+        admiral says, lifting the veil on space warfare.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div><b>MONDAY 7 DECEMBER 2026</b> &mdash; the day&rsquo;s news, as reported today</div>
+    <div>Sources: BBC &middot; Reuters &middot; AFP &middot; CNA &middot; Bernama</div>
+  </footer>
+
+</div>
+</body>
+</html>
